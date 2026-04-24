@@ -1,3 +1,4 @@
 node_modules
 .env
 .venv/
+external_eye_resnet_model.h5
